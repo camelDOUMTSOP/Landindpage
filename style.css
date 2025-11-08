@@ -1,0 +1,216 @@
+/* ==== Style Global ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background: #f8f9fa;
+}
+
+/* ==== Section Hero ==== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: #fff;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background: #fff;
+  color: #007bff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e3f2fd;
+}
+
+.hero-image img {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* ==== Services ==== */
+.services {
+  text-align: center;
+  padding: 60px 10%;
+  background: #fff;
+}
+
+.services h2 {
+  margin-bottom: 40px;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f1f3f5;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card i {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+/* ==== About ==== */
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 10%;
+  background: #f8f9fa;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+}
+
+.about-content img {
+  width: 200px;           /* ajuste selon ta mise en page */
+  height: 200px;          /* même valeur que width pour un vrai cercle */
+  object-fit: cover;      /* garde le bon cadrage */
+  border-radius: 50%;     /* rend l’image parfaitement ronde */
+  border: 3px solid #fff; /* optionnel : petit cadre blanc élégant */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* effet léger de profondeur */
+}
+
+.about-text {
+  flex: 1;
+}
+
+/* ==== Testimonials ==== */
+.testimonials {
+  background: #fff;
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.testimonial {
+  background: #f1f3f5;
+  padding: 25px;
+  border-radius: 12px;
+  width: 280px;
+  font-style: italic;
+}
+
+/* ==== Contact ==== */
+.contact {
+  text-align: center;
+  padding: 60px 10%;
+  background: #f8f9fa;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+button.btn {
+  cursor: pointer;
+}
+
+/* ==== Footer ==== */
+footer {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 25px 10%;
+}
+
+.social-links {
+  margin-top: 10px;
+}
+
+.social-links a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #e3f2fd;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-cards, .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
